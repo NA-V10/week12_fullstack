@@ -1,0 +1,14 @@
+{
+  "name": "zenith-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w apps/api",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/*",
+    "test": "npm run test -w apps/*"
+  }
+}
